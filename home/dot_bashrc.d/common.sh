@@ -298,6 +298,7 @@ label() {
     tmux set-option @label "$*"
   fi
 }
+alias l=label
 
 # Set a label on the current tmux pane. The top border of the pane shows it.
 #   plabel some text   Set the label to "some text".
