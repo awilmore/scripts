@@ -335,6 +335,7 @@ plabel() {
 }
 
 # Only run in interactive shells, outside tmux, if the attach script is installed.
-if [[ $- == *i* ]] && [ -z "$TMUX" ] && [ -x $HOME/.local/bin/tmuxattachsession ]; then
+# A tab that tab-sessions opens sets TAB_SESSIONS_NO_AUTOSTART, because it attaches to its own session.
+if [[ $- == *i* ]] && [ -z "$TMUX" ] && [ -z "$TAB_SESSIONS_NO_AUTOSTART" ] && [ -x $HOME/.local/bin/tmuxattachsession ]; then
   $HOME/.local/bin/tmuxattachsession
 fi
