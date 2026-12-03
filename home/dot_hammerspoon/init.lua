@@ -1,5 +1,5 @@
 -- Hammerspoon configuration.
--- Each new Typora or SmartGit window moves to the top-right corner of the
+-- Each new Typora, SmartGit or Safari window moves to the top-right corner of the
 -- external monitor. If no external monitor is connected, the built-in screen
 -- is used. This works for each start: Finder, Dock, Spotlight, md or sgit.
 -- Hammerspoon must have the Accessibility permission.
@@ -14,6 +14,7 @@ hs.window.animationDuration = 0
 local sizes = {
   Typora = { w = 0.7, h = 0.9 },
   SmartGit = { w = 0.8, h = 1 },
+  Safari = { w = 0.8, h = 1 },
 }
 
 -- Get the first screen that is not the built-in screen.
